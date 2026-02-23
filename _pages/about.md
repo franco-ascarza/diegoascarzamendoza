@@ -6,9 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a Research Professor of Economics and Director of the Applied Economics Graduate Program at the Graduate School of Government and Public Transformation, Tecnológico de Monterrey.
-
-My research interests include macroeconomics, household finance, and health economics. I am particularly interested in how economic policy and individual behavior interact to shape aggregate outcomes.
+I am a Research Professor of Economics at Tecnológico de Monterrey, where I direct the Applied Economics Graduate Program at the Graduate School of Government and Public Transformation. In Fall 2026, I will join Carleton College as an Assistant Professor of Economics.
 
 ---
 
