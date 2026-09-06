@@ -11,7 +11,7 @@ author_profile: true
 
 #### Health Dynamics and Annuitization Decisions: The Case of Social Security
 <span class="coauthor">*with Alex Carrasco*</span> [ [Draft](/files/ClaimingPaper2025.pdf) ]  
-<small>Presented: Grinnell College, Bank of Mexico, Tec de Monterrey, Universidad del Pacifico, ITAM alumni conference</small>
+<small>Presented: Penn Wharton Budget Model, Grinnell College, Bank of Mexico, Tec de Monterrey, Universidad del Pacifico, ITAM alumni conference</small>
 
 ---
 
@@ -23,16 +23,21 @@ author_profile: true
 
 #### On the Dynamics of Mental Health (Reject and Resubmit - Review of Economic Dynamics)
 <span class="coauthor">*with Christian Velasquez*</span> [ [Draft](/files/JMP-Mental.pdf) ]  
-<small>Presented: Tec de Monterrey (11/15/2024), University of Houston (11/20/2024), Essen Health Conference (05/29/2025)</small>
+<small>Presented: LAC Macro Conference, Carleton College, Tec de Monterrey (11/15/2024), University of Houston (11/20/2024), Essen Health Conference (05/29/2025)</small>
+
+---
+
+#### Is Trade War also a Gender War? Gender-specific Income Shocks and the Dynamics of Violence Against Women
+<span class="coauthor">*with Qinyou Hu and Xiongfei Li*</span> [ Draft Available Upon Request ]  
+
+---
+
+#### Spending Smarter under Demographic Pressure: Fiscal Efficiency, Health, and Gender Dynamics in Latin America
+<span class="coauthor">*with Héctor Villarreal*</span> [ Draft Available Upon Request ]
 
 ---
 
 ### Works in Progress
-
-#### Mortgage access expansion and land regulations: the case of the Manufactured Housing industry
-<span class="coauthor">*with Christian Velasquez*</span>
-
-#### Optimal Retirement Financing in the Presence of Annuity Markets
 
 #### Inequality and Opioids
 <span class="coauthor">*with Joseph Pedtke*</span>
@@ -40,8 +45,5 @@ author_profile: true
 #### Optimal Design of Pension and Health Systems in Dynamically Inefficient Economies
 <span class="coauthor">*with Alex Carrasco*</span>
 
-#### Mental Health Disparities by Gender and Race: A Dynamic Approach
-<span class="coauthor">*with Christian Velasquez*</span>
-
-#### Is Trade War Also A Gender War? Gender-specific Income Shocks and the Dynamics of Violence Against Women
-<span class="coauthor">*with Qinyou Hu and Xiongfei Li*</span>
+#### Cap-and-trade vs. Carbon Taxes: The Role of Transaction Costs and Social Cost of Carbon Uncertainty
+<span class="coauthor">*with Felipe Gómez-Trejos*</span>
