@@ -28,12 +28,12 @@ author_profile: true
 ---
 
 #### Is Trade War also a Gender War? Gender-specific Income Shocks and the Dynamics of Violence Against Women
-<span class="coauthor">*with Qinyou Hu and Xiongfei Li*</span> [ Draft Available Upon Request ]  
+<span class="coauthor">*with Qinyou Hu and Xiongfei Li*</span> <small>[ Draft Available Upon Request ] </small> 
 
 ---
 
 #### Spending Smarter under Demographic Pressure: Fiscal Efficiency, Health, and Gender Dynamics in Latin America
-<span class="coauthor">*with Héctor Villarreal*</span> [ Draft Available Upon Request ]
+<span class="coauthor">*with Héctor Villarreal*</span> <small>[ Draft Available Upon Request ]</small>
 
 ---
 
