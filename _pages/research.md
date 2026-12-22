@@ -9,6 +9,11 @@ author_profile: true
 
 ### Working Papers
 
+#### Spending Smarter under Demographic Pressure
+<span class="coauthor">with Hector Villarreal</span> [ [Draft](/files/DIP-FACT-Recibo_Ciclico_2025020031_S9AA-0066647145.pdf) ]  
+<small></small>
+---
+
 #### Health Dynamics and Annuitization Decisions: The Case of Social Security
 <span class="coauthor">*with Alex Carrasco*</span> [ [Draft](/files/ClaimingPaper2025.pdf) ]  
 <small>Presented: Penn Wharton Budget Model, Grinnell College, Bank of Mexico, Tec de Monterrey, Universidad del Pacifico, ITAM alumni conference</small>
