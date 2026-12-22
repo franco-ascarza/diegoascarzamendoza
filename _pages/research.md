@@ -11,7 +11,8 @@ author_profile: true
 
 #### Spending Smarter under Demographic Pressure
 <span class="coauthor">with Hector Villarreal</span> [ [Draft](/files/DIP-FACT-Recibo_Ciclico_2025020031_S9AA-0066647145.pdf) ]  
-<small></small>
+<small> </small>
+
 ---
 
 #### Health Dynamics and Annuitization Decisions: The Case of Social Security
